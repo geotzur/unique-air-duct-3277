@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import { services } from '@/lib/data';
 
 const navLinks = [
@@ -17,18 +18,24 @@ const navLinks = [
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [activeLink, setActiveLink] = useState('');
+  const [mounted, setMounted] = useState(false);
+  const pathname = usePathname();
+
+  // Normalise pathname: ensure trailing slash to match navLinks hrefs
+  const normalise = (p: string | null) => {
+    if (!p) return '';
+    return p.endsWith('/') ? p : p + '/';
+  };
+  const activeLink = mounted ? normalise(pathname) : '';
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 80);
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
-  useEffect(() => {
-    if (typeof window !== 'undefined') {
-      setActiveLink(window.location.pathname);
-    }
   }, []);
 
   return (
@@ -148,8 +155,12 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="flex items-center px-6 font-body text-base font-medium text-text-primary border-b border-border"
-                style={{ minHeight: '48px' }}
+                className="flex items-center px-6 font-body text-base font-medium border-b border-border"
+                style={{
+                  minHeight: '48px',
+                  color: activeLink === link.href ? '#c011d2' : '#150a18',
+                  borderLeft: activeLink === link.href ? '3px solid #c011d2' : '3px solid transparent',
+                }}
               >
                 {link.label}
               </Link>
