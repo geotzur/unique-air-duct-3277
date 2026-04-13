@@ -22,7 +22,7 @@ export function HeroSection() {
     >
       {/* Decorative concentric rings - right side */}
       <div
-        className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/4 pointer-events-none"
+        className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/4 pointer-events-none hidden md:block"
         style={{
           animation: loaded ? 'ringScaleIn 0.8s ease-out forwards' : 'none',
           opacity: 0,
@@ -50,7 +50,7 @@ export function HeroSection() {
 
       {/* Main content */}
       <div className="relative z-10 max-w-7xl mx-auto px-6 w-full py-16">
-        <div className="max-w-[52%] min-w-[280px]">
+        <div className="w-full md:max-w-[52%] min-w-[280px]">
           {/* Bronze hairline + label */}
           <div
             className="section-label-row"
@@ -67,7 +67,7 @@ export function HeroSection() {
           <h1
             className="font-heading font-extrabold tracking-tight"
             style={{
-              fontSize: 'clamp(52px, 6.25vw, 90px)',
+              fontSize: 'clamp(36px, 8vw, 90px)',
               lineHeight: 0.93,
               letterSpacing: '-0.02em',
               color: '#150a18',

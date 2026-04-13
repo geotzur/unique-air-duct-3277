@@ -99,7 +99,7 @@ export function ProcessStepsSection() {
             <button
               key={s.step}
               onClick={() => switchTab(i)}
-              className="relative flex items-center gap-3 px-4 py-3.5 text-left transition-all duration-150"
+              className="relative flex items-center gap-1 sm:gap-3 px-2 sm:px-4 py-3.5 text-left transition-all duration-150"
               style={{
                 background: activeTab === i ? '#c011d2' : 'transparent',
                 borderBottom: activeTab === i ? 'none' : '2px solid #e8d5f0',
@@ -123,13 +123,13 @@ export function ProcessStepsSection() {
           className="grid grid-cols-1 md:grid-cols-2 gap-0"
           style={{
             background: '#f5f0ff',
-            minHeight: '380px',
+            minHeight: 'auto',
             opacity: contentVisible ? 1 : 0,
             transition: 'opacity 0.25s ease',
           }}
         >
           {/* Left: icon */}
-          <div className="flex items-center justify-center p-12">
+          <div className="flex items-center justify-center p-8 sm:p-12">
             {stepIcons[step.step]}
           </div>
 

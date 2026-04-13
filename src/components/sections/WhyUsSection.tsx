@@ -43,7 +43,7 @@ export function WhyUsSection() {
 
         {/* Comparison columns */}
         <div
-          className="relative"
+          className="relative overflow-hidden"
           style={{
             border: '1px solid rgba(193,140,91,0.35)',
             borderRadius: 0,
@@ -58,11 +58,11 @@ export function WhyUsSection() {
               transition: 'opacity 0.4s ease 0.2s',
             }}
           >
-            <div className="py-4 px-6 text-center border-r border-primary/20">
-              <span className="font-heading font-semibold text-white/50 text-lg">Other Companies</span>
+            <div className="py-4 px-3 sm:px-6 text-center border-r border-primary/20">
+              <span className="font-heading font-semibold text-white/50 text-sm sm:text-lg">Other Companies</span>
             </div>
-            <div className="py-4 px-6 text-center" style={{ background: 'rgba(255,255,255,0.05)' }}>
-              <span className="font-heading font-bold text-white text-xl">Unique Air Duct</span>
+            <div className="py-4 px-3 sm:px-6 text-center" style={{ background: 'rgba(255,255,255,0.05)' }}>
+              <span className="font-heading font-bold text-white text-base sm:text-xl">Unique Air Duct</span>
             </div>
           </div>
 
@@ -98,7 +98,7 @@ function ComparisonRow({ them, us, index, inView }: {
     >
       {/* Left cell */}
       <div
-        className="flex items-center gap-3 px-6 py-4 border-r border-primary/20"
+        className="flex items-center gap-2 px-3 sm:px-6 py-3 sm:py-4 border-r border-primary/20"
         style={{
           opacity: inView ? 1 : 0,
           transform: inView ? 'translateX(0)' : 'translateX(-20px)',
@@ -109,8 +109,8 @@ function ComparisonRow({ them, us, index, inView }: {
           <path d="M18 6L6 18M6 6l12 12"/>
         </svg>
         <span
-          className="font-body text-white/60 text-sm group-hover:text-white/40 transition-colors duration-150"
-          style={{ fontSize: '15px' }}
+          className="font-body text-white/60 text-xs sm:text-sm group-hover:text-white/40 transition-colors duration-150"
+          style={{ fontSize: undefined }}
         >
           {them}
         </span>
@@ -118,7 +118,7 @@ function ComparisonRow({ them, us, index, inView }: {
 
       {/* Right cell */}
       <div
-        className="flex items-center gap-3 px-6 py-4 group-hover:bg-white/10 transition-colors duration-150"
+        className="flex items-center gap-2 px-3 sm:px-6 py-3 sm:py-4 group-hover:bg-white/10 transition-colors duration-150"
         style={{
           background: 'rgba(255,255,255,0.05)',
           opacity: inView ? 1 : 0,
@@ -130,8 +130,8 @@ function ComparisonRow({ them, us, index, inView }: {
           <polyline points="20 6 9 17 4 12"/>
         </svg>
         <span
-          className="font-body font-medium text-white/95 group-hover:text-white text-sm transition-colors duration-150"
-          style={{ fontSize: '15px' }}
+          className="font-body font-medium text-white/95 group-hover:text-white text-xs sm:text-sm transition-colors duration-150"
+          style={{ fontSize: undefined }}
         >
           {us}
         </span>

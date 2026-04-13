@@ -67,12 +67,12 @@ export function StatsSection() {
               key={stat.label}
               className="flex flex-col items-center text-center py-8 px-4 relative"
               style={{
-                borderRight: i < 3 ? '1px solid rgba(192,17,210,0.30)' : 'none',
+                borderRight: (i % 2 !== 1) ? '1px solid rgba(192,17,210,0.30)' : 'none',
               }}
             >
               <div
                 className="font-heading font-extrabold"
-                style={{ fontSize: '56px', lineHeight: 1, color: '#c18c5b' }}
+                style={{ fontSize: 'clamp(36px, 8vw, 56px)', lineHeight: 1, color: '#c18c5b' }}
               >
                 <CountUp target={stat.numeric} suffix={stat.suffix} decimal={stat.decimal} started={inView} />
               </div>

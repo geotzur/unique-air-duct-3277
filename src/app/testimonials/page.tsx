@@ -44,7 +44,7 @@ export default function TestimonialsPage() {
 
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6">
-          <div style={{ columns: '3', columnGap: '20px' }} className="masonry-grid">
+          <div style={{ columnGap: '20px' }} className="masonry-grid columns-1 sm:columns-2 lg:columns-3">
             {[...testimonials, ...testimonials].map((t, i) => {
               const initials = t.author.split(' ').map((n: string) => n[0]).join('').slice(0, 2);
               return (

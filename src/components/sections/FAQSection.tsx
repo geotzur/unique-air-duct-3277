@@ -51,10 +51,10 @@ export function FAQSection() {
         </div>
 
         {/* Split panel */}
-        <div className="grid grid-cols-1 md:grid-cols-[2fr_3fr] gap-0" style={{ minHeight: '480px' }}>
+        <div className="grid grid-cols-1 md:grid-cols-[2fr_3fr] gap-0" style={{ minHeight: 'auto' }}>
           {/* Left: question list */}
           <div
-            className="border-r border-white/10 pr-0"
+            className="md:border-r border-white/10 pr-0"
             style={{
               opacity: inView ? 1 : 0,
               transform: inView ? 'translateX(0)' : 'translateX(-20px)',
@@ -85,7 +85,7 @@ export function FAQSection() {
 
           {/* Right: answer */}
           <div
-            className="pl-0 md:pl-14 pt-4 md:pt-0"
+            className="pl-0 md:pl-14 pt-6 md:pt-0 border-t border-white/10 md:border-t-0"
             style={{
               opacity: inView ? 1 : 0,
               transform: inView ? 'translateX(0)' : 'translateX(20px)',
@@ -94,7 +94,7 @@ export function FAQSection() {
           >
             <div
               className="faq-scroll overflow-y-auto"
-              style={{ maxHeight: '360px' }}
+              style={{ maxHeight: 'clamp(200px, 50vw, 360px)' }}
               key={activeIndex}
             >
               <p

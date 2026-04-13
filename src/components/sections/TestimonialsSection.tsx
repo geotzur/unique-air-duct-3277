@@ -34,7 +34,7 @@ export function TestimonialsSection() {
         </div>
 
         {/* Masonry columns */}
-        <div style={{ columns: '3', columnGap: '20px' }} className="masonry-grid">
+        <div style={{ columnGap: '20px' }} className="masonry-grid columns-1 sm:columns-2 lg:columns-3">
           {testimonials.map((t, i) => {
             const col = i % 3;
             const delay = col * 120 + Math.floor(i / 3) * 80;

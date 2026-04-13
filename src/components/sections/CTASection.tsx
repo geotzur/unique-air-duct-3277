@@ -43,7 +43,7 @@ export function CTASection() {
         }}
       >
         <div
-          className="text-center px-12 py-16"
+          className="text-center px-6 sm:px-12 py-10 sm:py-16"
           style={{
             background: '#c011d2',
             borderRadius: '20px',
@@ -54,7 +54,7 @@ export function CTASection() {
           <a
             href="tel:5558472190"
             className="block font-body font-semibold mb-6 hover:opacity-80 transition-opacity"
-            style={{ fontSize: '28px', color: '#c18c5b' }}
+            style={{ fontSize: 'clamp(20px, 5vw, 28px)', color: '#c18c5b' }}
           >
             (555) 847-2190
           </a>
