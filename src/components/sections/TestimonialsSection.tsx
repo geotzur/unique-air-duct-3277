@@ -57,7 +57,7 @@ function TestimonialCard({ t, inView, delay }: {
 
   return (
     <div
-      className="group bg-white border border-border p-7 break-inside-avoid mb-5 transition-colors duration-200"
+      className="group bg-white border border-border p-5 sm:p-7 break-inside-avoid mb-5 transition-colors duration-200"
       style={{
         borderRadius: 0,
         opacity: inView ? 1 : 0,
@@ -101,7 +101,7 @@ function TestimonialCard({ t, inView, delay }: {
           <span className="font-heading font-semibold text-white text-sm">{initials}</span>
         </div>
         <div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
             <span className="font-heading font-semibold text-text-primary text-sm">{t.author}</span>
             <span style={{ color: '#c18c5b' }}>·</span>
             <span className="font-body text-text-secondary text-xs">{t.location}</span>

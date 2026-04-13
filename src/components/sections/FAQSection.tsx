@@ -94,7 +94,7 @@ export function FAQSection() {
           >
             <div
               className="faq-scroll overflow-y-auto"
-              style={{ maxHeight: 'clamp(200px, 50vw, 360px)' }}
+              style={{ maxHeight: 'clamp(280px, 60vh, 400px)' }}
               key={activeIndex}
             >
               <p

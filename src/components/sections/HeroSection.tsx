@@ -81,9 +81,9 @@ export function HeroSection() {
 
           {/* Subheadline */}
           <p
-            className="font-body mt-6 text-text-secondary"
+            className="font-body mt-6 text-text-secondary w-full"
             style={{
-              fontSize: '18px',
+              fontSize: 'clamp(15px, 4vw, 18px)',
               maxWidth: '460px',
               lineHeight: 1.6,
               opacity: loaded ? 1 : 0,

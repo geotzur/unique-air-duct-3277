@@ -65,10 +65,12 @@ export function StatsSection() {
           {stats.map((stat, i) => (
             <div
               key={stat.label}
-              className="flex flex-col items-center text-center py-8 px-4 relative"
-              style={{
-                borderRight: (i % 2 !== 1) ? '1px solid rgba(192,17,210,0.30)' : 'none',
-              }}
+              className={`flex flex-col items-center text-center py-8 px-4 relative ${
+                // Mobile 2-col: no border after cols 2 and 4 (index 1 and 3); Desktop 4-col: no border after last col (index 3)
+                i % 2 === 1
+                  ? 'border-r-0'
+                  : 'border-r border-r-[rgba(192,17,210,0.30)] md:border-r-[rgba(192,17,210,0.30)]'
+              } ${i === 3 ? 'md:border-r-0' : ''}`}
             >
               <div
                 className="font-heading font-extrabold"

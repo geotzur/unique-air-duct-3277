@@ -93,32 +93,28 @@ function ComparisonRow({ them, us, index, inView }: {
       className="grid grid-cols-2 group"
       style={{
         borderBottom: index < 5 ? '1px solid rgba(192,17,210,0.2)' : 'none',
-        minHeight: '64px',
       }}
     >
       {/* Left cell */}
       <div
-        className="flex items-center gap-2 px-3 sm:px-6 py-3 sm:py-4 border-r border-primary/20"
+        className="flex items-start gap-2 px-3 sm:px-6 py-3 sm:py-4 border-r border-primary/20"
         style={{
           opacity: inView ? 1 : 0,
           transform: inView ? 'translateX(0)' : 'translateX(-20px)',
           transition: `opacity 0.4s ease ${0.3 + index * 0.06}s, transform 0.4s ease ${0.3 + index * 0.06}s`,
         }}
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b84032" strokeWidth="2.5">
+        <svg className="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b84032" strokeWidth="2.5">
           <path d="M18 6L6 18M6 6l12 12"/>
         </svg>
-        <span
-          className="font-body text-white/60 text-xs sm:text-sm group-hover:text-white/40 transition-colors duration-150"
-          style={{ fontSize: undefined }}
-        >
+        <span className="font-body text-white/60 text-xs sm:text-sm group-hover:text-white/40 transition-colors duration-150 leading-snug">
           {them}
         </span>
       </div>
 
       {/* Right cell */}
       <div
-        className="flex items-center gap-2 px-3 sm:px-6 py-3 sm:py-4 group-hover:bg-white/10 transition-colors duration-150"
+        className="flex items-start gap-2 px-3 sm:px-6 py-3 sm:py-4 group-hover:bg-white/10 transition-colors duration-150"
         style={{
           background: 'rgba(255,255,255,0.05)',
           opacity: inView ? 1 : 0,
@@ -126,13 +122,10 @@ function ComparisonRow({ them, us, index, inView }: {
           transition: `opacity 0.4s ease ${0.3 + index * 0.06}s, transform 0.4s ease ${0.3 + index * 0.06}s`,
         }}
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c18c5b" strokeWidth="2.5">
+        <svg className="flex-shrink-0 mt-0.5" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c18c5b" strokeWidth="2.5">
           <polyline points="20 6 9 17 4 12"/>
         </svg>
-        <span
-          className="font-body font-medium text-white/95 group-hover:text-white text-xs sm:text-sm transition-colors duration-150"
-          style={{ fontSize: undefined }}
-        >
+        <span className="font-body font-medium text-white/95 group-hover:text-white text-xs sm:text-sm transition-colors duration-150 leading-snug">
           {us}
         </span>
       </div>

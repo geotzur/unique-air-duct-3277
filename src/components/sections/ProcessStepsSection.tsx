@@ -99,7 +99,7 @@ export function ProcessStepsSection() {
             <button
               key={s.step}
               onClick={() => switchTab(i)}
-              className="relative flex items-center gap-1 sm:gap-3 px-2 sm:px-4 py-3.5 text-left transition-all duration-150"
+              className="relative flex items-center gap-1 sm:gap-2 px-2 sm:px-4 py-3.5 text-left transition-all duration-150 min-w-0"
               style={{
                 background: activeTab === i ? '#c011d2' : 'transparent',
                 borderBottom: activeTab === i ? 'none' : '2px solid #e8d5f0',
@@ -113,7 +113,7 @@ export function ProcessStepsSection() {
               >
                 0{s.step}
               </span>
-              <span className="font-heading font-bold text-sm leading-tight">{s.title.split(' ').slice(0, 2).join(' ')}</span>
+              <span className="font-heading font-bold text-xs sm:text-sm leading-tight">{s.title.split(' ').slice(0, 2).join(' ')}</span>
             </button>
           ))}
         </div>
