@@ -49,6 +49,7 @@ export function StatsSection() {
 
   return (
     <section
+      id="statsbar"
       ref={ref}
       className="py-16"
       style={{ background: '#1a0a1e' }}
