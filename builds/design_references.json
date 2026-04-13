@@ -1,0 +1,52 @@
+[
+  {
+    "index": 1,
+    "url": "https://planetduct.com/",
+    "title": "Planet Duct",
+    "style": "Clean & Minimal",
+    "hero_style": "Full-width hero with teal brand color overlay, large sans-serif headline, single prominent CTA button centered",
+    "colors": "teal (#01626A), accent cyan (#019AA8), white background, dark charcoal text",
+    "layout_feel": "Spacious Elementor grid layout, generous whitespace between sections, YouTube integration for social proof, minimal visual clutter",
+    "standout": "The teal/cyan dual-tone brand palette feels fresh and airy for an air duct brand; the clean section breaks with lots of breathing room give it a spa-like calmness that differentiates it from heavy, industrial competitors"
+  },
+  {
+    "index": 2,
+    "url": "https://www.amistee.com/",
+    "title": "Amistee Air Duct Cleaning & Insulation",
+    "style": "Modern & Professional",
+    "hero_style": "Corporate multi-level navigation with dropdown menus, hero featuring trust signals and service entry points, mobile-first responsive design",
+    "colors": "corporate blue (#0055a5, #006bcb), accent green (#7ac41e), neutral gray, white",
+    "layout_feel": "Grid-based, rounded card components (rounded-2xl), multi-column service layout, accessibility-focused with keyboard nav support",
+    "standout": "Lato sans-serif used throughout for visual cohesion; shadow-lifted cards with rounded corners signal modern SaaS-style trust; the blue/green split gives an environmental credibility feel perfectly suited to air quality services"
+  },
+  {
+    "index": 3,
+    "url": "https://kohmar.com/",
+    "title": "Kohmar Air Duct Cleaning",
+    "style": "Warm & Inviting",
+    "hero_style": "Headline-forward hero with friendly conversational copy ('Keepin Ducts Dirt Free for Over 10 Years'), fleet imagery, warm amber/orange CTA accents",
+    "colors": "blue base, white background, orange/amber accent (#F5A623 range), warm gray supporting tones",
+    "layout_feel": "Service card grid with color-coded icons, before/after comparison panels, certification badges row, testimonial strip",
+    "standout": "The informal, friendly tagline humanizes what is usually a cold industrial service; orange CTAs pop warmly against the blue and white body, making the site feel approachable and locally trusted rather than corporate — reinforced by Forbes #1 HVAC Richmond 2024 badge"
+  },
+  {
+    "index": 4,
+    "url": "https://actionduct.com/",
+    "title": "Action Duct Cleaning Company",
+    "style": "Vibrant & Energetic",
+    "hero_style": "Bold headline 'Unleash the Power of Clean' over a full-width photo, immediately followed by a four-card service grid (Commercial, Industrial, Restaurant, Residential) with vivid imagery",
+    "colors": "crimson red (#e80e05), bright blue (#2d9ee4, #4B93CC), white, light gray (#EFEFEF)",
+    "layout_feel": "Dynamic card-grid sections, uppercase navigation, client logo marquee (Xerox, Marriott, Knotts Berry Farm), stat counters (47 Years, 30k+ Customers), testimonial carousel",
+    "standout": "The red+blue dual-energy palette and Montserrat/Poppins type combo feel bold and kinetic; client logos from major brands (Xerox, Marriott) immediately signal enterprise credibility; the 'Unleash the Power of Clean' hero line is one of the most memorable in the niche"
+  },
+  {
+    "index": 5,
+    "url": "https://www.airduct.cleaning/",
+    "title": "Sani-Clean Air Duct Cleaning",
+    "style": "Bold & Dark",
+    "hero_style": "Full-width rotating carousel hero with promotional banners on a dark-themed background, Monster Vacuum Trucks equipment messaging, high-contrast white text on dark overlays",
+    "colors": "dark navy/charcoal background, white text, bold red/orange promo accents, dark UI theme carried through",
+    "layout_feel": "Carousel-driven homepage, before/after gallery grid, multi-platform review aggregation display (Google, Angies List, BBB, Groupon), mobile-responsive image sets",
+    "standout": "The dark color scheme is rare in the air duct cleaning niche and immediately commands attention; Monster Vacuum Trucks copy paired with equipment imagery projects raw power and capability; 2500+ schema reviews displayed at 5-stars creates an overwhelming trust signal wall"
+  }
+]
